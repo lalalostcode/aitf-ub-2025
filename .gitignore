@@ -1,0 +1,14 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Large files
+seleksi/1-data-scraping/palm_oil_data.db
+seleksi/1-data-scraping/data/indonesia_palm_oil_v1_2_4_composite.csv

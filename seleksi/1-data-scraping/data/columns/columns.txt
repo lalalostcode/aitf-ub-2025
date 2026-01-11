@@ -1,0 +1,11 @@
+year
+province_of_production
+kabupaten_of_production
+product_type
+zero_deforestation_indonesia_palm_oil
+forest_500_palm_oil
+palm_oil_deforestation_10_year_total_exposure
+palm_oil_deforestation_annual_exposure
+oil_palm_ha
+volume
+exporter
